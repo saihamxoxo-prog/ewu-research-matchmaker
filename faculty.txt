@@ -1,0 +1,16 @@
+TJ|Dr. Taskeed Jabid|computer vision,machine learning,nlp,explainable ai,health informatics
+MK|Musharrat Khan|data science,machine learning,deep learning,data clustering,genetic algorithms
+NYA|Dr. Md. Nawab Yousuf Ali|nlp,ai,machine learning,deep learning,iot
+AKP|Dr. Anup Kumar Paul|machine learning,deep learning,wireless networks,iot,big data
+FH|Dr. Farhana Huq|ai,machine learning,human-centered ai,crowdsourcing,decision support
+MMI|Dr. Mohammad Manzurul Islam|cybersecurity,trust,machine learning,ai,iot
+HJ|Dr. Hosney Jahan|software testing,defect prediction,machine learning,deep learning
+SHK|M. Saddam Hossain Khan|vlsi design,iot,ai,machine learning,data science
+AR|Dr. Md. Atiqur Rahman|machine learning,deep learning,image processing
+MH|Mahamudul Hasan|recommender systems,deep learning,info retrieval,machine learning,data mining
+AWR|Dr. Ahmed Wasif Reza|ai,wireless networks,bioinformatics,robotics,iot
+MSA|Dr. Md Sawkat Ali|machine learning,iot,linear control,nonlinear control,converter design
+SAK|K. M. Safin Kamal|computer vision,nlp,deep learning,data mining,multimodal
+JAO|Jesan Ahammed Ovi|data mining,machine learning
+MMU|Md. Mohsin Uddin|ai,machine learning,data mining,nlp,big data
+ 
